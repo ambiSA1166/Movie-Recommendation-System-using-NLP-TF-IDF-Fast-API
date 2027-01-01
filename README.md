@@ -4,7 +4,7 @@ A content-based movie recommender built with TF-IDF and cosine similarity, serve
 
 **👉 [Live API documentation](https://movie-recommendation-system-using-nlp-tf-ewle.onrender.com/docs)** (may take a while to wake up on first load)
 
-**👉 [Live APP]( https://ambika-uci-customer-segmentation.streamlit.app/)** (may take a while to wake up on first load)
+**👉 [Live APP](https://movie-recommendation-system-using-nlp-tf-idf-fast-api-mwa6bg8e.streamlit.app/)** (may take a while to wake up on first load)
 
 
 ## Features
