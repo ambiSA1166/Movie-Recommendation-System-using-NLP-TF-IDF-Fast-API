@@ -3,7 +3,10 @@
 A content-based movie recommender built with TF-IDF and cosine similarity, served by a FastAPI backend with a Streamlit interface. Posters, search and movie details come from TMDB.
 
 **👉 [Live API documentation](https://movie-recommendation-system-using-nlp-tf-ewle.onrender.com/docs)** (may take a while to wake up on first load)
- 
+
+**👉 [Live APP]( https://ambika-uci-customer-segmentation.streamlit.app/)** (may take a while to wake up on first load)
+
+
 ## Features
  
 - Search movies by keyword
